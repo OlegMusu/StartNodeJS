@@ -1,1 +1,20 @@
-// Не дуже зрозумів що зробити з автором, версією та реченням
+{
+  "name": "Oleg",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OlegMusu/StartNodeJS.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OlegMusu/StartNodeJS/issues"
+  },
+  "homepage": "https://github.com/OlegMusu/StartNodeJS#readme",
+  "description": ""
+}
